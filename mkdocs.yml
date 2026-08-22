@@ -5,7 +5,7 @@ site_author: 'Dan McCreary'
 repo_name: 'GitHub Repo'
 site_url: 'https://dmccreary.github.io/conversational-ai/'
 repo_url: 'https://github.com/dmccreary/conversational-ai'
-edit_uri: 'blob/master/docs'
+edit_uri: 'blob/main/docs'
 
 nav:
   - Home: index.md
