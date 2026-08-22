@@ -91,7 +91,7 @@ You can find examples of over 40 other related Intelligent Textbooks here:
 
 [Intelligent Textbook Case Studies](https://dmccreary.github.io/intelligent-textbooks/case-studies/)
 
-The [Claude Skills for Building Intelligent Textbooks](https://dmccreary.github.io/claude-skills/) and the textbook on [Learning Graphs](https://dmccreary.github.io/learning-graphs/) are especially useful for anyone that would like to customize this textbook for your own classroom.
+The [Claude Skills for Building Intelligent Textbooks](https://dmccreary.github.io/ibook-skills/) and the textbook on [Learning Graphs](https://dmccreary.github.io/learning-graphs/) are especially useful for anyone that would like to customize this textbook for your own classroom.
 
 For readers not familiar with Graphs, these two intelligent textbooks are relevant.
 
