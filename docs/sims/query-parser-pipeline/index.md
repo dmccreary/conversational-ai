@@ -1,9 +1,9 @@
 ---
 title: Query Parser Processing Pipeline
 description: Interactive p5.js MicroSim for query parser processing pipeline.
-image: /sims/query-parser-pipeline/query-parser-pipeline.png
-og:image: /sims/query-parser-pipeline/query-parser-pipeline.png
-twitter:image: /sims/query-parser-pipeline/query-parser-pipeline.png
+image: sims/query-parser-pipeline/query-parser-pipeline.png
+og:image: sims/query-parser-pipeline/query-parser-pipeline.png
+twitter:image: sims/query-parser-pipeline/query-parser-pipeline.png
 social:
    cards: false
 quality_score: 0

@@ -1,10 +1,12 @@
 ---
 title: Transformer Architecture for Language Models
 description: Interactive diagram of a decoder-only transformer showing the upward flow from token IDs through attention and feed-forward blocks to a next-token probability distribution.
-image: transformer-architecture-for-language-models.png
+image: sims/transformer-architecture-for-language-models/transformer-architecture-for-language-models.png
 og:image: transformer-architecture-for-language-models.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Transformer Architecture for Language Models

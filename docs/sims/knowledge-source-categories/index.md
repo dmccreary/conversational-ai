@@ -1,10 +1,12 @@
 ---
 title: Knowledge Source Categories
 description: A diagram contrasting external (public) and internal (private) knowledge sources and how a RAG system retrieves from both based on user permissions.
-image: knowledge-source-categories.png
+image: sims/knowledge-source-categories/knowledge-source-categories.png
 og:image: knowledge-source-categories.png
 status: draft
 library: SVG
+social:
+  cards: false
 ---
 
 # Knowledge Source Categories

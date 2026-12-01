@@ -1,10 +1,12 @@
 ---
 title: Entity Extraction Architecture
 description: Mermaid block diagram showing how modern entity extraction combines rule-based, ML, and LLM strategies in parallel, then merges and links the results into a structured output.
-image: entity-extraction-architecture.png
+image: sims/entity-extraction-architecture/entity-extraction-architecture.png
 og:image: entity-extraction-architecture.png
 status: draft
 library: Mermaid
+social:
+  cards: false
 ---
 
 # Entity Extraction Architecture

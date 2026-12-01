@@ -1,10 +1,12 @@
 ---
 title: Context Management State Machine
 description: State diagram showing how conversation context evolves through single-turn, multi-turn, task-oriented, and long-term states, with a summarization loop.
-image: context-management-state-machine.png
+image: sims/context-management-state-machine/context-management-state-machine.png
 og:image: context-management-state-machine.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Context Management State Machine

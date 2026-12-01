@@ -1,10 +1,12 @@
 ---
 title: Framework Comparison Matrix
 description: Radar chart comparing Rasa, Dialogflow, Botpress, LangChain, and LlamaIndex across eight chatbot-framework evaluation dimensions on a 0 to 10 scale.
-image: framework-comparison-matrix.png
+image: sims/framework-comparison-matrix/framework-comparison-matrix.png
 og:image: framework-comparison-matrix.png
 status: draft
 library: Chart.js
+social:
+  cards: false
 ---
 
 # Framework Comparison Matrix

@@ -1,10 +1,12 @@
 ---
 title: RAG vs GraphRAG Architecture Comparison
 description: A side-by-side architecture comparison of standard RAG and GraphRAG, highlighting structural differences, capability gaps, and a capability table.
-image: rag-vs-graphrag-architecture-comparison.png
+image: sims/rag-vs-graphrag-architecture-comparison/rag-vs-graphrag-architecture-comparison.png
 og:image: rag-vs-graphrag-architecture-comparison.png
 status: draft
 library: HTML/CSS/JavaScript
+social:
+  cards: false
 ---
 
 # RAG vs GraphRAG Architecture Comparison

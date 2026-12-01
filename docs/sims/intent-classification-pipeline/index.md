@@ -1,10 +1,12 @@
 ---
 title: Intent Classification Pipeline
 description: Mermaid flowchart of the complete intent-classification pipeline, from user query through preprocessing and feature extraction to a classifier and confidence-scored prediction.
-image: intent-classification-pipeline.png
+image: sims/intent-classification-pipeline/intent-classification-pipeline.png
 og:image: intent-classification-pipeline.png
 status: draft
 library: Mermaid
+social:
+  cards: false
 ---
 
 # Intent Classification Pipeline

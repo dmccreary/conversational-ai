@@ -1,10 +1,12 @@
 ---
 title: Inverted Index Structure
 description: Interactive p5.js MicroSim that builds a real inverted index from three short documents and steps through tokenizing, normalizing, and index building to show how each term maps to a postings list.
-image: inverted-index.png
+image: sims/inverted-index/inverted-index.png
 og:image: inverted-index.png
 status: draft
 library: p5.js
+social:
+  cards: false
 ---
 
 # Inverted Index Structure

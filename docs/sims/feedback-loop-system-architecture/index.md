@@ -1,10 +1,12 @@
 ---
 title: Feedback Loop System Architecture
 description: An interactive Mermaid workflow showing the eight-stage feedback loop from user interaction through analysis, human review, corrective action, validation, and deployment.
-image: feedback-loop-system-architecture.png
+image: sims/feedback-loop-system-architecture/feedback-loop-system-architecture.png
 og:image: feedback-loop-system-architecture.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Feedback Loop System Architecture

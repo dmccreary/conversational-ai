@@ -1,10 +1,12 @@
 ---
 title: Chat Widget Integration Patterns
 description: Layered architecture diagram showing how a chat widget embeds into a website and connects through real-time protocols to backend chatbot services.
-image: chat-widget-integration-patterns.png
+image: sims/chat-widget-integration-patterns/chat-widget-integration-patterns.png
 og:image: chat-widget-integration-patterns.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Chat Widget Integration Patterns

@@ -1,10 +1,12 @@
 ---
 title: Vector Database Architecture Comparison
 description: Layered architecture comparison of FAISS, Pinecone, and Weaviate, with a feature matrix covering deployment, pricing, metadata, hybrid search, and GPU support.
-image: vector-database-architecture-comparison.png
+image: sims/vector-database-architecture-comparison/vector-database-architecture-comparison.png
 og:image: vector-database-architecture-comparison.png
 status: draft
 library: HTML/CSS/JS
+social:
+  cards: false
 ---
 
 # Vector Database Architecture Comparison

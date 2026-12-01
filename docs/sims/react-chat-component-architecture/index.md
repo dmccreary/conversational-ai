@@ -1,10 +1,12 @@
 ---
 title: React Chat Component Architecture
 description: Component tree of a typical React chat interface showing parent-child relationships, props, state, and the callback-up props-down data flow.
-image: react-chat-component-architecture.png
+image: sims/react-chat-component-architecture/react-chat-component-architecture.png
 og:image: react-chat-component-architecture.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # React Chat Component Architecture

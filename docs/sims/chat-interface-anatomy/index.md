@@ -1,10 +1,12 @@
 ---
 title: Chat Interface Anatomy
 description: An annotated, interactive chat-UI mockup with twelve numbered markers explaining each component's design rationale and best practices.
-image: chat-interface-anatomy.png
+image: sims/chat-interface-anatomy/chat-interface-anatomy.png
 og:image: chat-interface-anatomy.png
 status: draft
 library: HTML/CSS/JavaScript interactive mockup
+social:
+  cards: false
 ---
 
 # Chat Interface Anatomy

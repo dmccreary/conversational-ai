@@ -1,10 +1,12 @@
 ---
 title: LangChain Agent Architecture
 description: Interactive p5.js animation of a LangChain agent reasoning loop that dynamically selects and executes tools, with a step-by-step execution log.
-image: langchain-agent-architecture.png
+image: sims/langchain-agent-architecture/langchain-agent-architecture.png
 og:image: langchain-agent-architecture.png
 status: draft
 library: p5.js
+social:
+  cards: false
 ---
 
 # LangChain Agent Architecture

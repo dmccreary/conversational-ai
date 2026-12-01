@@ -1,10 +1,12 @@
 ---
 title: User Context Data Model
 description: An interactive vis-network graph of the user-context data model, with a central User connected to profile, preferences, history, sessions, queries, settings, and behavioral patterns.
-image: user-context-data-model.png
+image: sims/user-context-data-model/user-context-data-model.png
 og:image: user-context-data-model.png
 status: draft
 library: vis-network
+social:
+  cards: false
 ---
 
 # User Context Data Model

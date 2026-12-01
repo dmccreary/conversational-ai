@@ -1,10 +1,12 @@
 ---
 title: Cypher Query Visualization
 description: Write or pick Cypher template queries and watch pattern matching and traversal animate on a graph, with a live results table and execution stats.
-image: cypher-query-visualization.png
+image: sims/cypher-query-visualization/cypher-query-visualization.png
 og:image: cypher-query-visualization.png
 status: draft
 library: vis-network
+social:
+  cards: false
 ---
 
 # Cypher Query Visualization

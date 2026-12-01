@@ -1,10 +1,12 @@
 ---
 title: RAG MicroSim
 description: An interactive p5.js simulator that runs the three RAG steps - retrieval, augmentation, and generation - on a mini document corpus you can query.
-image: rag-microsim.png
+image: sims/rag-microsim/rag-microsim.png
 og:image: rag-microsim.png
 status: draft
 library: p5.js
+social:
+  cards: false
 ---
 
 # RAG MicroSim

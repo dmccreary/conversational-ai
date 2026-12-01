@@ -1,10 +1,12 @@
 ---
 title: RBAC Architecture
 description: Mermaid layered diagram of role-based access control, showing users, roles with inheritance, permissions, and the authorization flow when a chatbot processes a query.
-image: rbac-architecture.png
+image: sims/rbac-architecture/rbac-architecture.png
 og:image: rbac-architecture.png
 status: draft
 library: Mermaid
+social:
+  cards: false
 ---
 
 # RBAC Architecture

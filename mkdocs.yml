@@ -78,9 +78,11 @@ nav:
     - Feedback Button UI Patterns: sims/feedback-button-ui-patterns/index.md
     - Feedback Loop System Architecture: sims/feedback-loop-system-architecture/index.md
     - Framework Comparison Matrix: sims/framework-comparison-matrix/index.md
+    - Full-Text Search Capabilities: sims/full-text-search/index.md
     - Graph Data Model Visualization: sims/graph-data-model-visualization/index.md
     - Intent Classification Pipeline: sims/intent-classification-pipeline/index.md
     - Interactive Regular Expression Pattern Matcher: sims/regex-matcher/index.md
+    - Inverted Index Structure: sims/inverted-index/index.md
     - Knowledge Source Categories: sims/knowledge-source-categories/index.md
     - LangChain Agent Architecture: sims/langchain-agent-architecture/index.md
     - Latency Waterfall Visualization: sims/latency-waterfall-visualization/index.md
@@ -92,6 +94,7 @@ nav:
     - Personalization Decision Tree: sims/personalization-decision-tree/index.md
     - POS Tagging Process Flow: sims/pos-tagging-process-flow/index.md
     - Production Pipeline Architecture: sims/production-pipeline-architecture/index.md
+    - Query Parser Processing Pipeline: sims/query-parser-pipeline/index.md
     - Query Template Matching Flow: sims/query-template-matching-flow/index.md
     - RAG Limitations Overview: sims/rag-limitations-overview/index.md
     - RAG MicroSim: sims/rag-microsim/index.md
@@ -158,6 +161,12 @@ nav:
 
 theme:
   name: material
+  # `variant: classic` tells Zensical to render the Material-for-MkDocs look;
+  # mkdocs-material itself ignores this key (harmless under the old builder).
+  variant: classic
+  # overrides/main.html extends base.html's extrahead block for the social
+  # preview meta tags described above.
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo.png
@@ -180,7 +189,10 @@ theme:
 plugins:
   - search
   - social
-  - social_override
+# MkDocs-only guard: warns on `mkdocs serve` (see hooks/mkdocs_serve_warning.py).
+# Zensical never loads `hooks:` entries, so this is a no-op there.
+hooks:
+  - hooks/mkdocs_serve_warning.py
 markdown_extensions:
   # Order is important!
   - md_in_html

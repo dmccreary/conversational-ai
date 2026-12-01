@@ -1,10 +1,12 @@
 ---
 title: User Query Components
 description: Mermaid flowchart showing how a natural-language user query splits into an intent and entities that combine into an actionable, structured request.
-image: user-query-components.png
+image: sims/user-query-components/user-query-components.png
 og:image: user-query-components.png
 status: draft
 library: Mermaid
+social:
+  cards: false
 ---
 
 # User Query Components

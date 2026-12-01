@@ -1,10 +1,12 @@
 ---
 title: Feedback Button UI Patterns
 description: Four interactive panels comparing minimal, labeled, follow-up, and emoji-scale patterns for collecting feedback on chatbot responses.
-image: feedback-button-ui-patterns.png
+image: sims/feedback-button-ui-patterns/feedback-button-ui-patterns.png
 og:image: feedback-button-ui-patterns.png
 status: draft
 library: HTML/CSS/JavaScript interactive mockup
+social:
+  cards: false
 ---
 
 # Feedback Button UI Patterns

@@ -1,10 +1,12 @@
 ---
 title: Personalization Decision Tree
 description: An interactive Mermaid decision tree showing how a chatbot decides how much to personalize a response based on authentication, permissions, preferences, and history.
-image: personalization-decision-tree.png
+image: sims/personalization-decision-tree/personalization-decision-tree.png
 og:image: personalization-decision-tree.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Personalization Decision Tree

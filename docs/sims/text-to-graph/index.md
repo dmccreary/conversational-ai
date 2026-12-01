@@ -2,8 +2,10 @@
 title: Text-to-Knowledge-Graph Benchmark Comparison
 description: Interactive bar chart comparing model performance across multiple text-to-knowledge-graph benchmarks including Text2KGBench and Text2KGBench-LettrIA.
 quality_score: 90
-image: /sims/text-to-graph/text-to-graph-benchmark-chart.png
-og:image: /sims/text-to-graph/text-to-graph-benchmark-chart.png
+image: sims/text-to-graph/text-to-graph-benchmark-chart.png
+og:image: sims/text-to-graph/text-to-graph-benchmark-chart.png
+social:
+  cards: false
 ---
 
 # Text-to-Knowledge-Graph Benchmark Comparison

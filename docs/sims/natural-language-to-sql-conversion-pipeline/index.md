@@ -1,10 +1,12 @@
 ---
 title: Natural Language to SQL Conversion Pipeline
 description: Architecture of a pipeline that converts natural language questions to executed SQL using parallel template, LLM, and semantic strategies plus validation and safety layers.
-image: natural-language-to-sql-conversion-pipeline.png
+image: sims/natural-language-to-sql-conversion-pipeline/natural-language-to-sql-conversion-pipeline.png
 og:image: natural-language-to-sql-conversion-pipeline.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Natural Language to SQL Conversion Pipeline

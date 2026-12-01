@@ -1,10 +1,12 @@
 ---
 title: Rasa Architecture Components
 description: Layered architecture diagram of the Rasa framework, tracing a message through channels, the NLU pipeline, Core dialog management, and custom actions.
-image: rasa-architecture-components.png
+image: sims/rasa-architecture-components/rasa-architecture-components.png
 og:image: rasa-architecture-components.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Rasa Architecture Components

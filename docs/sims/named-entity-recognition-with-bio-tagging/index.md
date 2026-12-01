@@ -1,10 +1,12 @@
 ---
 title: Named Entity Recognition with BIO Tagging
 description: Interactive p5.js MicroSim that labels each token in a sentence with BIO tags, showing how NER models mark entity boundaries and types.
-image: named-entity-recognition-with-bio-tagging.png
+image: sims/named-entity-recognition-with-bio-tagging/named-entity-recognition-with-bio-tagging.png
 og:image: named-entity-recognition-with-bio-tagging.png
 status: draft
 library: p5.js
+social:
+  cards: false
 ---
 
 # Named Entity Recognition with BIO Tagging

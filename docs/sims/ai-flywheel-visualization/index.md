@@ -1,10 +1,12 @@
 ---
 title: AI Flywheel Visualization
 description: An interactive flywheel infographic showing how chatbot usage, feedback, better models, and satisfaction reinforce each other with growing momentum.
-image: ai-flywheel-visualization.png
+image: sims/ai-flywheel-visualization/ai-flywheel-visualization.png
 og:image: ai-flywheel-visualization.png
 status: draft
 library: HTML/CSS/JavaScript SVG infographic
+social:
+  cards: false
 ---
 
 # AI Flywheel Visualization

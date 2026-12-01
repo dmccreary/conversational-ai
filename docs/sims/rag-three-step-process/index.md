@@ -1,10 +1,12 @@
 ---
 title: RAG Three-Step Process
 description: An interactive flowchart of the Retrieval-Augmented Generation pattern showing how a user query flows through retrieval, augmentation, and generation.
-image: rag-three-step-process.png
+image: sims/rag-three-step-process/rag-three-step-process.png
 og:image: rag-three-step-process.png
 status: draft
 library: Mermaid
+social:
+  cards: false
 ---
 
 # RAG Three-Step Process

@@ -1,10 +1,12 @@
 ---
 title: Word Embedding Vector Space Visualization
 description: Chart.js scatter plot showing how word embeddings place semantically related words close together in vector space, with color-coded clusters and a king-to-queen relationship arrow.
-image: word-embedding-vector-space-visualization.png
+image: sims/word-embedding-vector-space-visualization/word-embedding-vector-space-visualization.png
 og:image: word-embedding-vector-space-visualization.png
 status: draft
 library: Chart.js
+social:
+  cards: false
 ---
 
 # Word Embedding Vector Space Visualization

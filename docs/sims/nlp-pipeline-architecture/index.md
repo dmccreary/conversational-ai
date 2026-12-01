@@ -1,10 +1,12 @@
 ---
 title: NLP Pipeline Architecture
 description: Layered architecture diagram showing how raw text flows through preprocessing, morphology, syntax, and semantic analysis to a structured output.
-image: nlp-pipeline-architecture.png
+image: sims/nlp-pipeline-architecture/nlp-pipeline-architecture.png
 og:image: nlp-pipeline-architecture.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # NLP Pipeline Architecture

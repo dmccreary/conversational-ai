@@ -1,10 +1,12 @@
 ---
 title: Byte Pair Encoding Merge Process
 description: Interactive flowchart showing how Byte Pair Encoding iteratively merges the most frequent character pairs to build a subword vocabulary.
-image: byte-pair-encoding-merge-process.png
+image: sims/byte-pair-encoding-merge-process/byte-pair-encoding-merge-process.png
 og:image: byte-pair-encoding-merge-process.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Byte Pair Encoding Merge Process

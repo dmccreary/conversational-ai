@@ -1,10 +1,12 @@
 ---
 title: Production Pipeline Architecture
 description: Architecture diagram of a production NLP pipeline with caching, three confidence-based processing paths, graceful error fallback, and a cache write-back loop.
-image: production-pipeline-architecture.png
+image: sims/production-pipeline-architecture/production-pipeline-architecture.png
 og:image: production-pipeline-architecture.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Production Pipeline Architecture

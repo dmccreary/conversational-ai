@@ -1,10 +1,12 @@
 ---
 title: Embedding Model Comparison
 description: Side-by-side diagram comparing how Word2Vec, GloVe, and FastText learn word embeddings, with a feature comparison table.
-image: embedding-model-comparison.png
+image: sims/embedding-model-comparison/embedding-model-comparison.png
 og:image: embedding-model-comparison.png
 status: draft
 library: HTML/CSS/JS
+social:
+  cards: false
 ---
 
 # Embedding Model Comparison

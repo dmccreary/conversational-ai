@@ -1,10 +1,12 @@
 ---
 title: Corporate Nervous System in Action
 description: An interactive p5.js impact-analysis simulator that animates the blast radius of a change or incident across an IT-infrastructure knowledge graph.
-image: corporate-nervous-system-in-action.png
+image: sims/corporate-nervous-system-in-action/corporate-nervous-system-in-action.png
 og:image: corporate-nervous-system-in-action.png
 status: draft
 library: p5.js
+social:
+  cards: false
 ---
 
 # Corporate Nervous System in Action

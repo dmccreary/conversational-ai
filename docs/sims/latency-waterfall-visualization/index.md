@@ -1,10 +1,12 @@
 ---
 title: Latency Waterfall Visualization
 description: Horizontal stacked bar chart breaking down chatbot response latency for a simple template query versus a complex RAG plus LLM query.
-image: latency-waterfall-visualization.png
+image: sims/latency-waterfall-visualization/latency-waterfall-visualization.png
 og:image: latency-waterfall-visualization.png
 status: draft
 library: Chart.js
+social:
+  cards: false
 ---
 
 # Latency Waterfall Visualization

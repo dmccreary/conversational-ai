@@ -1,10 +1,12 @@
 ---
 title: Dimensionality Reduction Visualization
 description: Interactive p5.js MicroSim that projects 30 high-dimensional word embeddings to 2D and lets students compare PCA, t-SNE, and UMAP layouts.
-image: dimensionality-reduction-visualization.png
+image: sims/dimensionality-reduction-visualization/dimensionality-reduction-visualization.png
 og:image: dimensionality-reduction-visualization.png
 status: draft
 library: p5.js
+social:
+  cards: false
 ---
 
 # Dimensionality Reduction Visualization

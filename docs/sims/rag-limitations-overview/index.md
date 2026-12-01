@@ -1,10 +1,12 @@
 ---
 title: RAG Limitations Overview
 description: An interactive infographic covering the three main categories of RAG limitations - context length, hallucination, and factual accuracy - with examples and mitigations.
-image: rag-limitations-overview.png
+image: sims/rag-limitations-overview/rag-limitations-overview.png
 og:image: rag-limitations-overview.png
 status: draft
 library: HTML/CSS/JavaScript
+social:
+  cards: false
 ---
 
 # RAG Limitations Overview

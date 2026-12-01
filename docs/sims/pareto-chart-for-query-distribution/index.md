@@ -1,10 +1,12 @@
 ---
 title: Pareto Chart for Query Distribution
 description: An interactive Chart.js Pareto chart showing how a small number of chatbot intent types accounts for the majority of query traffic, with an 80% threshold and focus zone.
-image: pareto-chart-for-query-distribution.png
+image: sims/pareto-chart-for-query-distribution/pareto-chart-for-query-distribution.png
 og:image: pareto-chart-for-query-distribution.png
 status: draft
 library: Chart.js
+social:
+  cards: false
 ---
 
 # Pareto Chart for Query Distribution

@@ -1,10 +1,12 @@
 ---
 title: Dependency Parse Tree
 description: Interactive dependency parse tree for the sentence "Show me the sales report for the last quarter" with color-coded grammatical relations.
-image: dependency-parse-tree.png
+image: sims/dependency-parse-tree/dependency-parse-tree.png
 og:image: dependency-parse-tree.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Dependency Parse Tree

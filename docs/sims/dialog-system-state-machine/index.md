@@ -1,10 +1,12 @@
 ---
 title: Dialog System State Machine
 description: Interactive Mermaid state diagram showing how a task-oriented dialog system manages conversation flow through states and transitions for a flight booking task.
-image: dialog-system-state-machine.png
+image: sims/dialog-system-state-machine/dialog-system-state-machine.png
 og:image: dialog-system-state-machine.png
 status: draft
 library: Mermaid
+social:
+  cards: false
 ---
 
 # Dialog System State Machine

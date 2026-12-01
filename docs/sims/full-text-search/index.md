@@ -1,10 +1,12 @@
 ---
 title: Full-Text Search Capabilities
 description: Interactive p5.js MicroSim that runs a real full-text search over five documents and shows how case folding, stemming, phrase matching, proximity search, and wildcards change the matches, precision, and recall.
-image: full-text-search.png
+image: sims/full-text-search/full-text-search.png
 og:image: full-text-search.png
 status: draft
 library: p5.js
+social:
+  cards: false
 ---
 
 # Full-Text Search Capabilities

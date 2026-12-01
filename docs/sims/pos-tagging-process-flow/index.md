@@ -1,10 +1,12 @@
 ---
 title: POS Tagging Process Flow
 description: Flowchart of the part-of-speech tagging algorithm, showing how a tagger uses statistical probabilities and context to label each word.
-image: pos-tagging-process-flow.png
+image: sims/pos-tagging-process-flow/pos-tagging-process-flow.png
 og:image: pos-tagging-process-flow.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # POS Tagging Process Flow

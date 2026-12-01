@@ -1,10 +1,12 @@
 ---
 title: Query Template Matching Flow
 description: Flowchart showing how a chatbot matches a question to a SQL query template, extracts and validates parameters, executes the query, and formats the response.
-image: query-template-matching-flow.png
+image: sims/query-template-matching-flow/query-template-matching-flow.png
 og:image: query-template-matching-flow.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Query Template Matching Flow

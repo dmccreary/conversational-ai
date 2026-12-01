@@ -1,10 +1,12 @@
 ---
 title: Vector Index Comparison
 description: Interactive p5.js panels showing how Flat, IVF, and HNSW vector indexes organize data for fast similarity search, with a speed and accuracy comparison table.
-image: vector-index-comparison.png
+image: sims/vector-index-comparison/vector-index-comparison.png
 og:image: vector-index-comparison.png
 status: draft
 library: p5.js
+social:
+  cards: false
 ---
 
 # Vector Index Comparison

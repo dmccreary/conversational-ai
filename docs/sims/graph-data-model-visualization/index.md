@@ -1,10 +1,12 @@
 ---
 title: Graph Data Model Visualization
 description: An interactive vis-network graph of an IT infrastructure that demonstrates the node, edge, and property data model with filtering, traversal, and impact analysis.
-image: graph-data-model-visualization.png
+image: sims/graph-data-model-visualization/graph-data-model-visualization.png
 og:image: graph-data-model-visualization.png
 status: draft
 library: vis-network
+social:
+  cards: false
 ---
 
 # Graph Data Model Visualization

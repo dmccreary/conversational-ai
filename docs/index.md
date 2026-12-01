@@ -1,18 +1,20 @@
 ---
 title: Conversational AI
 description: A college level course on search and creating chatbots using AI.
-image: /img/social-preview-cover.png
-og:image: /img/social-preview-cover.png
-twitter:image: /img/social-preview-cover.png
+image: img/cover.png
+og:image: img/cover.png
+twitter:image: img/cover.png
 hide:
     toc
+social:
+  cards: false
 ---
 <style>
 .md-content__inner h1 {display: none !important;}
 </style>
 # Conversational AI
 
-![](./img/social-preview-cover.png)
+![](./img/cover.png)
 
 Welcome to the website for the Conversational AI course.  
 

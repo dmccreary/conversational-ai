@@ -1,10 +1,12 @@
 ---
 title: FAQ System Architecture
 description: Mermaid data-flow diagram showing how an FAQ system processes a user question through input processing, semantic matching, retrieval, and response delivery, with a feedback loop.
-image: faq-system-architecture.png
+image: sims/faq-system-architecture/faq-system-architecture.png
 og:image: faq-system-architecture.png
 status: draft
 library: Mermaid
+social:
+  cards: false
 ---
 
 # FAQ System Architecture

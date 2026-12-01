@@ -1,10 +1,12 @@
 ---
 title: Response Generation Architecture
 description: Flowchart of the chatbot response pipeline from user input through intent-based strategy selection (template, retrieval, LLM) to a quality-checked reply.
-image: response-generation-architecture.png
+image: sims/response-generation-architecture/response-generation-architecture.png
 og:image: response-generation-architecture.png
 status: draft
 library: Mermaid.js
+social:
+  cards: false
 ---
 
 # Response Generation Architecture
