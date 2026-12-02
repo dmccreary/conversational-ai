@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/conversational-ai/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Fconversational--ai-blue?logo=github)](https://github.com/dmccreary/conversational-ai)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -14,7 +15,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/conversational-a
 
 ## Overview
 
-This is an interactive, AI-generated intelligent textbook on **Conversational AI** designed for college sophomores and anyone interested in building intelligent chatbots and conversational AI systems. Built using MkDocs with the Material theme, it incorporates learning graphs, concept dependencies, interactive MicroSims, and AI-assisted content generation.
+This is an interactive, AI-generated intelligent textbook on **Conversational AI** designed for college sophomores and anyone interested in building intelligent chatbots and conversational AI systems. Built using MkDocs with the Material theme (it also builds with Zensical, the Rust-based successor to MkDocs from the same team), it incorporates learning graphs, concept dependencies, interactive MicroSims, and AI-assisted content generation.
 
 The course teaches students to build production-quality chatbots from the ground up, starting with basic keyword search and progressing to cutting-edge GraphRAG systems that power modern conversational AI. The curriculum covers search technologies, natural language processing, large language models, embeddings, vector databases, RAG patterns, knowledge graphs, and production deployment with security and privacy considerations.
 
@@ -61,9 +62,10 @@ cd conversational-ai
 This project uses MkDocs with the Material theme and social card plugins:
 
 ```bash
-pip install mkdocs
+pip install mkdocs         # the established builder
 pip install mkdocs-material
 pip install pillow cairosvg
+pip install zensical       # the new one
 ```
 
 ### Build and Serve Locally
@@ -72,23 +74,23 @@ Build the site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This will build the site and push it to the `gh-pages` branch for automatic hosting on GitHub Pages.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Using the Textbook
 
@@ -237,6 +239,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful, responsive documentation theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis-network](https://visjs.org/)** - Network visualization library for the learning graph viewer
 - **[Python](https://www.python.org/)** - Programming language and ecosystem
 - **[Claude AI](https://claude.ai)** by Anthropic - AI-assisted content generation and curation
